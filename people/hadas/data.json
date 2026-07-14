@@ -1,0 +1,61 @@
+{
+  "_comment": "Hadas — built ONLY from facts stated in the WhatsApp discussion. Everything marked «...» must be filled from her real existing CV (the .docx on the user's local drive, not accessible to the cloud agent). Do NOT invent experience, employers, dates, or software she does not actually use.",
+  "lang": "he",
+  "dir": "rtl",
+  "font": "David",
+  "name": "הדס «שם משפחה»",
+  "title": "מנהלת חשבונות / חשבת שכר",
+  "contact": {
+    "phone": "«טלפון»",
+    "email": "«אימייל»",
+    "location": "«עיר מגורים»",
+    "links": ""
+  },
+  "labels": {
+    "summary": "תמצית מקצועית"
+  },
+  "summary": "מחפשת תפקיד בהנהלת חשבונות ובחשבות שכר. «הוסיפי 2–3 שורות מקורות החיים הקיימים: שנות ניסיון, סוגי חברות/היקף, ותחומי אחריות אמיתיים בלבד.» [אופציונלי, לשיקולכם — הצעת האם: לפתוח במשפט המשקף אחריות, למשל \"אחות בכורה במשפחה בת 6 ילדים\". להשאיר רק אם מרגיש נכון לכם.]",
+  "sections": [
+    {
+      "heading": "ניסיון תעסוקתי",
+      "type": "experience",
+      "items": [
+        {
+          "role": "«תפקיד — מהקו\"ח הקיים»",
+          "org": "«מקום עבודה»",
+          "dates": "«שנים»",
+          "bullets": [
+            "«תחום אחריות / הישג אמיתי מהקו\"ח»",
+            "«בליטה נוספת — פועל + מה + באיזה כלי + תוצאה»"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "השכלה",
+      "type": "education",
+      "items": [
+        {
+          "degree": "«תעודת הנהלת חשבונות / חשבות שכר / תואר — מהקו\"ח»",
+          "org": "«מוסד לימודים»",
+          "dates": "«שנים»",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "heading": "כישורים",
+      "type": "skills",
+      "items": [
+        {
+          "group": "תוכנות",
+          "items": "«למלא רק תוכנות שהדס באמת עובדת איתן, למשל: חשבשבת, מיכפל, עוקץ, SAP, Excel»"
+        },
+        {
+          "group": "שפות",
+          "items": "«שפות ורמה — מהקו\"ח»"
+        }
+      ]
+    }
+  ]
+}

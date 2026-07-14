@@ -1,0 +1,56 @@
+{
+  "_comment": "Copy this folder to people/<slug>/ and fill in real facts only. Text wrapped in «...» is a placeholder to replace or delete. Set dir to 'rtl' for Hebrew/Arabic, 'ltr' for English.",
+  "lang": "he",
+  "dir": "rtl",
+  "font": "David",
+  "name": "«שם מלא»",
+  "title": "«תפקיד / כותרת מטרה»",
+  "contact": {
+    "phone": "«טלפון»",
+    "email": "«אימייל»",
+    "location": "«עיר מגורים»",
+    "links": ""
+  },
+  "labels": {
+    "summary": "תמצית"
+  },
+  "summary": "«2–4 שורות תמצית — מבוסס אך ורק על עובדות אמיתיות מקורות החיים המקוריים.»",
+  "sections": [
+    {
+      "heading": "ניסיון תעסוקתי",
+      "type": "experience",
+      "items": [
+        {
+          "role": "«תפקיד»",
+          "org": "«שם מקום העבודה»",
+          "dates": "«שנים»",
+          "bullets": [
+            "«תיאור אחריות/הישג אמיתי»"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "השכלה",
+      "type": "education",
+      "items": [
+        {
+          "degree": "«תואר / תעודה»",
+          "org": "«מוסד לימודים»",
+          "dates": "«שנים»",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "heading": "כישורים",
+      "type": "skills",
+      "items": [
+        {
+          "group": "«קטגוריה»",
+          "items": "«פירוט כישורים/תוכנות אמיתיים בלבד»"
+        }
+      ]
+    }
+  ]
+}

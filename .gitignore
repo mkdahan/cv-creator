@@ -3,3 +3,8 @@ desktop.ini
 Thumbs.db
 .DS_Store
 *.tmp
+
+# Generated CV output + Python cruft
+output/
+__pycache__/
+*.pyc
